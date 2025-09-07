@@ -1,0 +1,401 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Inter', sans-serif;
+    scroll-behavior: smooth;
+    color: white;
+}
+
+body{
+    background-color: rgba(11, 7, 5, 1);
+}
+
+nav{
+    display: flex;
+    width: 100%;
+    height: 120px;
+    background-color: #1E1A17;
+    align-items: center;
+    color: white;
+    justify-content: space-between;
+    padding-left: 50px;
+    padding-right: 50px;
+    /* border-bottom: solid 2px white; */
+}
+
+nav h1 a{
+    text-decoration: none;
+}
+
+nav ul{
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    gap: 5rem;
+    justify-content: end;
+    padding-right: 100px;
+}
+
+nav ul li{
+    list-style: none;
+    
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-family: 'Jua', 'Inter', sans-serif;
+    font-size: 20px;
+    transition: 200ms;
+    border-bottom: solid 2px rgba(255, 255, 255, 0);
+}
+
+
+nav ul li a:hover{
+    border-bottom: solid 2px white;
+}
+
+
+.Container-logup-btn{
+    gap: 1rem;
+    display: flex;
+}
+
+nav .SignUp_Btn, nav .LogIn_Btn{
+  width: 100px;
+  height: 50px; 
+  border-radius: 25px;
+  font-size: 20px;
+  font-family: 'Jua', sans-serif;
+  border: white 3px solid;
+  transition: 200ms;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+}
+
+nav .SignUp_Btn{
+    background-color: white;
+    color: black;
+    
+    
+}
+nav .LogIn_Btn{
+    background: none;
+    border: white solid 3px;
+    color: white;
+}
+nav .SignUp_Btn:hover{
+    background: none;
+    border: white solid 3px;
+    color: white;
+}
+
+nav .LogIn_Btn:hover{
+    background: white;
+    border: white solid 3px;
+    color: black;
+}
+
+.home1{
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+.banner-home{
+    width: 1167px;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+.home2{
+    width: 100%;
+    display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   
+}
+.home2 ul{
+ display: flex;
+ text-align: center;
+ height: 300px;
+ align-items: center;
+ gap: 10rem;
+}
+
+.home2 ul li{
+    text-align: start;
+    list-style: none;
+}
+.home2 ul img{
+    width: 213px;
+    height: 189px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.home2 ul li a{
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.pelajari1{
+    gap: 6rem;
+    display: flex;
+    flex-direction: column;
+    padding-top: 100px;
+}
+.pelajari1 h3{
+    width: 130px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 50px;
+}
+
+.pelajari1 h3 img:hover{
+    cursor: pointer;
+}
+
+.pelajari1 .container-materi1, .container-materi2, .container-materi3, .container-materi4{
+    gap: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+.pelajari1 .materi1, .materi2, .materi3, .materi4{
+    width: 70%;
+    height: auto;
+   padding: 40px;
+    box-shadow: 1px 1px 10px rgb(49, 38, 38);
+    border-radius: 20px;
+    background-color:  rgba(11, 7, 5, 1);
+    text-align: justify;
+   margin-left: 50px;
+}
+
+.quiz1{
+    gap: 5rem;
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+}
+
+.container-quiz-chapter1{
+    margin-top: 50px;
+}
+
+.container-quiz-chapter1, .container-quiz-chapter2, .container-quiz-chapter3, .container-quiz-chapter4{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.quiz1 .chapter1,.chapter2, .chapter3, .chapter4{
+   width: 1100px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.quiz1 div button{
+z-index: 1;
+color: black;
+cursor: pointer;
+font-family: 'Jua', 'Inter', sans-serif;
+font-size: 30px;
+padding: 5px;
+border-radius: 14px;
+border: 2px black solid;
+width: auto;
+height: 40px;
+display: flex;
+align-items: center;
+filter: brightness(100%);
+transition: 300ms;
+}
+
+.quiz1 div button a{
+    color: black;
+    font-family: 'Jua', 'Inter', sans-serif;
+    text-decoration: none;
+}
+
+.quiz1 div button:hover{
+    filter: brightness(70%);
+}
+
+
+.quiz1 div img{
+    width: 1100px;
+    height: 250px;
+    object-fit: cover;
+    position: absolute;
+    z-index: -1;
+    border-radius: 50px;
+}
+
+.Chapter-bagian1{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top:5rem;
+    align-items: center;
+}
+
+.Chapter-soal{
+    margin: 100px;
+}
+.Chapter-bagian1 img{
+    width: 1100px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.Chapter-soal form input{
+    cursor: pointer;
+
+}
+
+.Chapter1-soal form p{
+    margin-bottom: 5px;
+}
+
+.btn_submit_soal{
+    color: black;
+    width: 190px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bolder;
+    background-color: white;
+    border: 2px rgba(255, 255, 255, 0) solid;
+    transition: 200ms;
+    margin-top: 50px;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn_submit_soal:hover{
+    background-color: rgba(11, 7, 5, 1);;
+    border: 2px white solid;
+    color: white;
+    box-shadow: 0px 0px 10px white;
+}
+
+.btn_submit_soal:hover a{
+    color: white;
+}
+.btn_submit_soal a{
+    text-decoration: none;
+    color: black;
+    transition: 200ms;
+    width: 190px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ 
+    border-radius: 20px;
+}
+
+.container-nilai{
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nilai{
+    display: grid;
+    grid-template-columns: 250px 250px;
+    
+    text-align: center;
+    border-bottom: white 3px solid;
+    gap: 1rem;
+    padding-bottom: 3rem;
+}
+
+.nilai p{
+    font-family: 'Jua', 'Inter', sans-serif;
+    font-size: 25px;
+}
+
+.container-TotalPoin{
+    display: flex;
+    width: 500px;
+    justify-content: space-between;
+}
+
+.container-TotalPoin p, .container-TotalPoin span{
+ 
+ font-size: 20px;
+ font-family: 'Jua', 'Inter', sans-serif;
+}
+
+footer{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    /* border-top: solid white 2px; */
+    background-color: #1E1A17;
+    align-items: center;
+    height: 150px;
+    padding: 50px;
+    padding-right: 130px;
+    margin-top: 100px;
+} 
+
+
+.btn-back {
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+    font-family: 'Jua', 'Inter', sans-serif;
+    width: 170px;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 200ms;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin-left: 100px;
+    
+}
+
+.btn-back:hover{
+    background-color: rgba(255, 255, 255, 0);
+    color: white;
+    border: 2px solid white;
+    box-shadow: 0px 0px 10px white;
+}
+
+footer div{
+    display: flex;
+    gap: 10rem;
+}
+
+footer h1 a{
+    text-decoration: none;
+}
+
+footer div ul li{
+    list-style: none;
+}
+
+footer div ul li a{
+    text-decoration: none;
+}
